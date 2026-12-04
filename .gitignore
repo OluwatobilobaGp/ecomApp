@@ -9,6 +9,17 @@ dist/
 web-build/
 expo-env.d.ts
 
+
+# Claude
+.claude/
+
+# IDEs and editors
+.idea/
+
+# VS Code
+.vscode/
+
+
 # Native
 .kotlin/
 *.orig.*
