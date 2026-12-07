@@ -7,7 +7,7 @@ export default function App() {
   return (
     <View style={styles.container}>
       <Text style={styles.text}>
-        Hello, World!
+        Hello, World! This is my App
 
       </Text>
       <Greeting name="Oluwatobiloba" age={16} />
